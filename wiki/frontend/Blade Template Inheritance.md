@@ -30,13 +30,13 @@ return view("pages.search.{$device->value}", [
 
 ### Parent ↔ Child 디렉티브 대응 표
 
-| Parent 쪽 | Child 쪽 | 결과 |
-|---|---|---|
-| `@yield('title')` | `@section('title') … @endsection` 또는 `@section('title', $value)` | `@yield`의 자리를 child의 `@section` 내용이 메운다 |
-| `@section('x') … @show` | (대응 없음) | child에 같은 이름의 `@section`이 없으면 **parent의 기본 내용이 그대로 출력** |
-| `@section('x') … @show` | `@section('x') … @endsection` | child의 내용이 **parent의 내용을 덮어쓴다** |
-| `@section('x') … @show` | `@section('x') … @parent … @endsection` | `@parent` 위치에 **parent의 원래 내용이 삽입**(덮어쓰기가 아니라 합성) |
-| `@stack('scripts')` | `@push('scripts') … @endpush` / `@prepend('scripts') … @endprepend` | `@push`는 스택 **뒤**, `@prepend`는 **앞**. 여러 번 호출하면 순서대로 누적 |
+| Parent 쪽                | Child 쪽                                                             | 결과                                                      |
+| ----------------------- | ------------------------------------------------------------------- | ------------------------------------------------------- |
+| `@section('x') … @show` | (대응 없음)                                                             | child에 같은 이름의 `@section`이 없으면 **parent의 기본 내용이 그대로 출력** |
+| `@section('x') … @show` | `@section('x') … @endsection`                                       | child의 내용이 **parent의 내용을 덮어쓴다**                         |
+| `@section('x') … @show` | `@section('x') … @parent … @endsection`                             | `@parent` 위치에 **parent의 원래 내용이 삽입**(덮어쓰기가 아니라 합성)       |
+| `@stack('scripts')`     | `@push('scripts') … @endpush` / `@prepend('scripts') … @endprepend` | `@push`는 스택 **뒤**, `@prepend`는 **앞**. 여러 번 호출하면 순서대로 누적 |
+| `@yield('title')`       | `@section('title') … @endsection` 또는 `@section('title', $value)`    | `@yield`의 자리를 child의 `@section` 내용이 메운다                 |
 
 ## Laravel 구현
 

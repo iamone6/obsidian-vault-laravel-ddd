@@ -19,14 +19,14 @@ NativePHP for Mobile은 **Laravel 앱을 iOS/Android 네이티브 앱으로 만�
 
 ### Laravel 개발자 입장에서의 대응 관계
 
-| Laravel 웹 | NativePHP Mobile v4 |
-|---|---|
+| Laravel 웹                         | NativePHP Mobile v4                     |
+| --------------------------------- | --------------------------------------- |
 | `routes/web.php` + `Route::get()` | `routes/mobile.php` + `Route::native()` |
-| Livewire 컴포넌트 | `NativeComponent` (거의 동일한 감각) |
-| Blade 뷰 + HTML 태그 | Blade 뷰 + `<native:*>` EDGE 컴포넌트 |
-| `redirect()->route()` | `$this->navigate('/path')` |
-| 브라우저 뒤로가기 | 네이티브 내비게이션 스택 (`$this->back()`) |
-| `php artisan serve` | `php artisan native:run` |
+| Livewire 컴포넌트                     | `NativeComponent` (거의 동일한 감각)           |
+| Blade 뷰 + HTML 태그                 | Blade 뷰 + `<native:*>` EDGE 컴포넌트        |
+| `redirect()->route()`             | `$this->navigate('/path')`              |
+| 브라우저 뒤로가기                         | 네이티브 내비게이션 스택 (`$this->back()`)         |
+| `php artisan serve`               | `php artisan native:run`                |
 
 ## Laravel 구현
 
