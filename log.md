@@ -18,6 +18,8 @@ ACTION 종류:
 
 ---
 
+[2026-12-13] [ADD] 질의 응답("Martin Joo DDD 원칙을 Claude Code 코딩 시 적용하려면") 중 AI Coding Guidelines for DDD 페이지 생성 (`wiki/tooling/`) — 가이드라인/스킬/deptrac 강제 3층 구조, Martin Joo 2단 구조 기준 가이드라인 템플릿, 패턴별 스킬 분할, Claude Code PostToolUse 훅으로 deptrac 연결(원본 소스 없음, 출처 별도 표기), "싹부터 자르기" 운영 흐름 / 갱신: Laravel Boost·Static Analysis(related와 참고 섹션에 역링크 추가), index.md(tooling 표 등록, 통계 91페이지)
+
 [2026-09-18] [ADD] 질의 응답("Model vs Service Class" → "Application Service vs Aggregate" → "Domain Service 디렉토리 배치") 중 Domain Service 페이지 생성 — Application Service와의 구분 기준표(부작용/트랜잭션/호출주체), BC별 4레이어 구조와 Martin Joo 2단 구조 각각에서의 배치, LCA API 사례(Design Philosophy) 교차 링크 / 갱신: Directory Structure("Domain/{Feature}/ 안에서 Application Service vs Domain Service 구분하기" 섹션 추가), Layered Architecture("별도 페이지 예정" 문구를 실제 링크로 교체), Application Service·Action Pattern(참고 섹션에 Domain Service 역링크 추가)
 
 [2026-08-28] [UPDATE] Directory Structure — "구조 선택 기준" 섹션 추가 (BC별 4레이어 완전분리 vs Martin Joo 2단 구조를 Bounded Context 개수/애그리거트 복잡도/Eloquent 분리 필요도/팀 구조/인터페이스 다양성 기준으로 비교, 질의 응답 중 작성)

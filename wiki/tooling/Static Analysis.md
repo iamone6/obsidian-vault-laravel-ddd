@@ -2,7 +2,7 @@
 title: Static Analysis (PHPInsights, Larastan, Deptrac)
 category: tooling
 tags: [static-analysis, phpstan, larastan, deptrac, phpinsights, architecture-enforcement]
-related: [[Layered Architecture]], [[CI-CD Pipeline]], [[Directory Structure]]
+related: [[Layered Architecture]], [[CI-CD Pipeline]], [[Directory Structure]], [[AI Coding Guidelines for DDD]]
 ---
 
 # Static Analysis (PHPInsights, Larastan, Deptrac)
@@ -90,4 +90,5 @@ ruleset:
 - [[Layered Architecture]] — deptrac이 강제하는 레이어 개념
 - [[CI-CD Pipeline]] — 이 도구들을 파이프라인에 통합하는 방법
 - [[Directory Structure]] — deptrac 레이어 정의와 대응되는 폴더 구조
+- [[AI Coding Guidelines for DDD]] — deptrac을 AI 코딩 에이전트 훅에 연결해 규칙 위반을 즉시 피드백하는 방법
 - 소스: Static Analysis And CI/CD Pipelines (Martin Joo)

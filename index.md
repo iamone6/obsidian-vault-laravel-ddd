@@ -91,6 +91,7 @@ Laravel + DDD 위키 페이지 카탈로그. 카테고리별로 정리되어 있
 | [[Static Analysis]] | PHPInsights, Larastan, Deptrac을 통한 품질·아키텍처 검사 |
 | [[CI-CD Pipeline]] | Github Actions / Gitlab CI 파이프라인 구성 |
 | [[Laravel Boost]] | AI 코딩 에이전트에 프로젝트 컨텍스트(스키마·라우트·컨벤션)를 제공하는 공식 MCP 도구 — Guidelines/Skills/MCP Server 3기둥 |
+| [[AI Coding Guidelines for DDD]] | Martin Joo DDD 원칙을 AI 코딩 에이전트에 적용 — 가이드라인/스킬/deptrac 강제 3층 구조 |
 
 ---
 
@@ -150,5 +151,5 @@ Laravel + DDD 위키 페이지 카탈로그. 카테고리별로 정리되어 있
 
 ## 통계
 
-- 전체 페이지: 90
-- 최종 업데이트: 2026-09-18
+- 전체 페이지: 91
+- 최종 업데이트: 2026-12-13

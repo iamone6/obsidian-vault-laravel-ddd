@@ -2,7 +2,7 @@
 title: Laravel Boost (AI 코딩 에이전트 컨텍스트 도구)
 category: tooling
 tags: [laravel, boost, mcp, ai-guidelines, agent-skills, ai-coding]
-related: [[Laravel MCP]], [[Static Analysis]], [[CI-CD Pipeline]], [[Directory Structure]]
+related: [[Laravel MCP]], [[Static Analysis]], [[CI-CD Pipeline]], [[Directory Structure]], [[AI Coding Guidelines for DDD]]
 ---
 
 # Laravel Boost (AI 코딩 에이전트 컨텍스트 도구)
@@ -225,5 +225,6 @@ Boost 기본 지원 목록에 없는 AI 도구를 쓴다면, `Laravel\Boost\Inst
 
 - [[Laravel MCP]] — Boost의 "MCP Server" 기둥이 사용하는 기반 프로토콜. 다만 `laravel/mcp`는 **내 앱의 업무 기능**(주문 조회 등)을 AI 클라이언트에 노출하는 툴킷이고, Boost는 **AI 에이전트에게 내 프로젝트 자체의 상태**(스키마·라우트·버전·컨벤션)를 알려주는 완제품 MCP 서버라는 점에서 방향이 다르다.
 - [[Directory Structure]] — `.ai/guidelines/`, `.ai/skills/`도 프로젝트 구조에 커밋되는 팀 자산이라는 점에서 같은 맥락
+- [[AI Coding Guidelines for DDD]] — 이 페이지의 Guidelines/Skills를 Martin Joo DDD 원칙에 적용한 템플릿과 deptrac 훅 연동
 - [[Static Analysis]] / [[CI-CD Pipeline]] — 코드 품질을 자동으로 지켜주는 다른 개발 도구들과 같은 카테고리
 - 소스: Laravel Boost 완전 정복 (laravel.com/ai/boost, Laravel 13.x 공식 문서, Hafiz Riaz 블로그 종합)
